@@ -1,0 +1,10 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=5.20
+
+# Optional: enables the XGBoost model. The app runs fine without it.
+# (Use xgboost-cpu on Streamlit Cloud: the plain "xgboost" wheel is very large
+#  and can make dependency installation time out.)
+# xgboost-cpu>=2.0
